@@ -11,10 +11,12 @@ Composer commands for running them.
 - Composer Normalize and License Checker
 - PHPStan with PHPUnit and Mockery extensions
 - Psalm with PHPUnit and Mockery plugins
-- Roave Security Advisories
 
 The package requires PHP 8.3 or later. Composer selects the newest compatible
 tool versions for the PHP version used by your project.
+
+Composer itself warns about packages with known security problems: since 2.4 with `composer audit` and after each update,
+and since 2.9 it also refuses to update to them. Use Composer 2.9 or newer.
 
 ## Installation
 
